@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:58:36.736Z",
+  "generated_at": "2027-01-01T07:13:04.721Z",
   "repo": "barbarkaragul-oss/will-github-run-my-cron",
   "observe_from": "2026-09-15T10:00:00Z",
   "settle_hours": 24,
@@ -30203,15 +30203,9 @@
     {
       "canary": ":00",
       "tick": "2026-10-02T08:00:00.000Z",
-      "state": "ran",
-      "delay_s": 347,
-      "run": {
-        "id": 36982105353,
-        "created_at": "2026-10-02T08:05:47Z",
-        "run_started_at": "2026-10-02T08:05:47Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/36982105353"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30225,29 +30219,17 @@
     {
       "canary": ":15",
       "tick": "2026-10-02T08:15:00.000Z",
-      "state": "ran",
-      "delay_s": 1103,
-      "run": {
-        "id": 36984698089,
-        "created_at": "2026-10-02T08:33:23Z",
-        "run_started_at": "2026-10-02T08:33:23Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/36984698089"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
       "canary": ":17",
       "tick": "2026-10-02T08:17:00.000Z",
-      "state": "ran",
-      "delay_s": 831,
-      "run": {
-        "id": 36984453827,
-        "created_at": "2026-10-02T08:30:51Z",
-        "run_started_at": "2026-10-02T08:30:51Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/36984453827"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30261,15 +30243,9 @@
     {
       "canary": ":37",
       "tick": "2026-10-02T08:37:00.000Z",
-      "state": "ran",
-      "delay_s": 1123,
-      "run": {
-        "id": 36986837436,
-        "created_at": "2026-10-02T08:55:43Z",
-        "run_started_at": "2026-10-02T08:55:43Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/36986837436"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30299,15 +30275,9 @@
     {
       "canary": ":05",
       "tick": "2026-10-02T09:05:00.000Z",
-      "state": "ran",
-      "delay_s": 1992,
-      "run": {
-        "id": 36990919144,
-        "created_at": "2026-10-02T09:38:12Z",
-        "run_started_at": "2026-10-02T09:38:12Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/36990919144"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30521,15 +30491,9 @@
     {
       "canary": ":30",
       "tick": "2026-10-02T12:30:00.000Z",
-      "state": "ran",
-      "delay_s": 1688,
-      "run": {
-        "id": 37009922232,
-        "created_at": "2026-10-02T12:58:08Z",
-        "run_started_at": "2026-10-02T12:58:08Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/37009922232"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30543,29 +30507,17 @@
     {
       "canary": ":45",
       "tick": "2026-10-02T12:45:00.000Z",
-      "state": "ran",
-      "delay_s": 1410,
-      "run": {
-        "id": 37011033486,
-        "created_at": "2026-10-02T13:08:30Z",
-        "run_started_at": "2026-10-02T13:08:30Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/37011033486"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
       "canary": ":53",
       "tick": "2026-10-02T12:53:00.000Z",
-      "state": "ran",
-      "delay_s": 1243,
-      "run": {
-        "id": 37011599759,
-        "created_at": "2026-10-02T13:13:43Z",
-        "run_started_at": "2026-10-02T13:13:43Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/37011599759"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30699,15 +30651,9 @@
     {
       "canary": ":00",
       "tick": "2026-10-02T15:00:00.000Z",
-      "state": "ran",
-      "delay_s": 1807,
-      "run": {
-        "id": 37027411204,
-        "created_at": "2026-10-02T15:30:07Z",
-        "run_started_at": "2026-10-02T15:30:07Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/37027411204"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30721,29 +30667,17 @@
     {
       "canary": ":15",
       "tick": "2026-10-02T15:15:00.000Z",
-      "state": "ran",
-      "delay_s": 1868,
-      "run": {
-        "id": 37029293759,
-        "created_at": "2026-10-02T15:46:08Z",
-        "run_started_at": "2026-10-02T15:46:08Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/37029293759"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
       "canary": ":17",
       "tick": "2026-10-02T15:17:00.000Z",
-      "state": "ran",
-      "delay_s": 1779,
-      "run": {
-        "id": 37029355152,
-        "created_at": "2026-10-02T15:46:39Z",
-        "run_started_at": "2026-10-02T15:46:39Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/37029355152"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -30757,15 +30691,9 @@
     {
       "canary": ":37",
       "tick": "2026-10-02T15:37:00.000Z",
-      "state": "ran",
-      "delay_s": 1196,
-      "run": {
-        "id": 37030539960,
-        "created_at": "2026-10-02T15:56:56Z",
-        "run_started_at": "2026-10-02T15:56:56Z",
-        "conclusion": "success",
-        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/37030539960"
-      },
+      "state": "dropped",
+      "delay_s": null,
+      "run": null,
       "extra_runs": []
     },
     {
@@ -183509,7 +183437,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-30T20:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183531,7 +183459,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-30T20:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183539,7 +183467,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-30T20:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183547,7 +183475,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-30T20:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183555,7 +183483,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-30T20:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183563,7 +183491,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-30T20:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183599,7 +183527,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-30T21:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183635,7 +183563,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-30T21:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183643,7 +183571,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-30T21:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183651,7 +183579,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-30T21:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183659,7 +183587,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-30T21:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183667,7 +183595,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-30T22:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183675,7 +183603,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-30T22:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183683,7 +183611,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-30T22:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183691,7 +183619,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-30T22:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183699,7 +183627,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-30T22:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183707,7 +183635,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-30T22:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183715,7 +183643,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-30T22:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183723,7 +183651,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-30T22:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183731,7 +183659,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-30T23:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183739,7 +183667,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-30T23:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183747,7 +183675,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-30T23:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183755,7 +183683,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-30T23:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183805,7 +183733,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-30T23:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183813,7 +183741,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-31T00:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183821,7 +183749,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-31T00:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183829,7 +183757,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-31T00:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183837,7 +183765,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-31T00:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183845,7 +183773,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-31T00:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183853,7 +183781,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-31T00:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183861,7 +183789,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-31T00:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183869,7 +183797,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-31T00:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183877,7 +183805,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-31T01:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183899,7 +183827,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-31T01:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183907,7 +183835,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-31T01:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183915,7 +183843,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-31T01:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183923,7 +183851,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-31T01:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183931,7 +183859,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-31T01:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -183967,7 +183895,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-31T02:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184003,7 +183931,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-31T02:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184011,7 +183939,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-31T02:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184019,7 +183947,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-31T02:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184027,7 +183955,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-31T02:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184035,7 +183963,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-31T03:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184043,7 +183971,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-31T03:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184051,7 +183979,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-31T03:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184059,7 +183987,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-31T03:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184067,7 +183995,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-31T03:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184075,7 +184003,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-31T03:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184083,7 +184011,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-31T03:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184091,7 +184019,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-31T03:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184099,7 +184027,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-31T04:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184107,7 +184035,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-31T04:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184115,7 +184043,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-31T04:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184123,7 +184051,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-31T04:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184131,7 +184059,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-31T04:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184139,7 +184067,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-31T04:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184147,7 +184075,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-31T04:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184155,7 +184083,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-31T04:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184163,7 +184091,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-31T05:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184171,7 +184099,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-31T05:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184179,7 +184107,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-31T05:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184187,7 +184115,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-31T05:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184195,7 +184123,7 @@
     {
       "canary": ":30",
       "tick": "2026-12-31T05:30:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184203,7 +184131,7 @@
     {
       "canary": ":37",
       "tick": "2026-12-31T05:37:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184211,7 +184139,7 @@
     {
       "canary": ":45",
       "tick": "2026-12-31T05:45:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184219,7 +184147,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-31T05:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184227,7 +184155,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-31T06:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184235,7 +184163,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-31T06:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184243,7 +184171,7 @@
     {
       "canary": ":15",
       "tick": "2026-12-31T06:15:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184251,7 +184179,7 @@
     {
       "canary": ":17",
       "tick": "2026-12-31T06:17:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184301,7 +184229,7 @@
     {
       "canary": ":53",
       "tick": "2026-12-31T06:53:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184309,7 +184237,7 @@
     {
       "canary": ":00",
       "tick": "2026-12-31T07:00:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -184317,7 +184245,7 @@
     {
       "canary": ":05",
       "tick": "2026-12-31T07:05:00.000Z",
-      "state": "pending",
+      "state": "dropped",
       "delay_s": null,
       "run": null,
       "extra_runs": []
@@ -185211,6 +185139,804 @@
     {
       "canary": ":53",
       "tick": "2026-12-31T19:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2026-12-31T20:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2026-12-31T20:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2026-12-31T20:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2026-12-31T20:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2026-12-31T20:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2026-12-31T20:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2026-12-31T20:45:00.000Z",
+      "state": "ran",
+      "delay_s": 2824,
+      "run": {
+        "id": 53041640691,
+        "created_at": "2026-12-31T21:32:04Z",
+        "run_started_at": "2026-12-31T21:32:04Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53041640691"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2026-12-31T20:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2026-12-31T21:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2026-12-31T21:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2026-12-31T21:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2026-12-31T21:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2026-12-31T21:30:00.000Z",
+      "state": "ran",
+      "delay_s": 1873,
+      "run": {
+        "id": 53045198322,
+        "created_at": "2026-12-31T22:01:13Z",
+        "run_started_at": "2026-12-31T22:01:13Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53045198322"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2026-12-31T21:37:00.000Z",
+      "state": "ran",
+      "delay_s": 1787,
+      "run": {
+        "id": 53045891621,
+        "created_at": "2026-12-31T22:06:47Z",
+        "run_started_at": "2026-12-31T22:06:47Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53045891621"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2026-12-31T21:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2026-12-31T21:53:00.000Z",
+      "state": "ran",
+      "delay_s": 3521,
+      "run": {
+        "id": 53051274870,
+        "created_at": "2026-12-31T22:51:41Z",
+        "run_started_at": "2026-12-31T22:51:41Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53051274870"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2026-12-31T22:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2026-12-31T22:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2026-12-31T22:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2026-12-31T22:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2026-12-31T22:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2026-12-31T22:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2026-12-31T22:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2026-12-31T22:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2026-12-31T23:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2026-12-31T23:05:00.000Z",
+      "state": "ran",
+      "delay_s": 1236,
+      "run": {
+        "id": 53055191331,
+        "created_at": "2026-12-31T23:25:36Z",
+        "run_started_at": "2026-12-31T23:25:36Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53055191331"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2026-12-31T23:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2026-12-31T23:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2026-12-31T23:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2026-12-31T23:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2026-12-31T23:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2026-12-31T23:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T00:00:00.000Z",
+      "state": "ran",
+      "delay_s": 284,
+      "run": {
+        "id": 53059505298,
+        "created_at": "2027-01-01T00:04:44Z",
+        "run_started_at": "2027-01-01T00:04:44Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53059505298"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T00:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2027-01-01T00:15:00.000Z",
+      "state": "ran",
+      "delay_s": 739,
+      "run": {
+        "id": 53062155274,
+        "created_at": "2027-01-01T00:27:19Z",
+        "run_started_at": "2027-01-01T00:27:19Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53062155274"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2027-01-01T00:17:00.000Z",
+      "state": "ran",
+      "delay_s": 712,
+      "run": {
+        "id": 53062329689,
+        "created_at": "2027-01-01T00:28:52Z",
+        "run_started_at": "2027-01-01T00:28:52Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53062329689"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2027-01-01T00:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2027-01-01T00:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2027-01-01T00:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2027-01-01T00:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T01:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T01:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2027-01-01T01:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2027-01-01T01:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2027-01-01T01:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2027-01-01T01:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2027-01-01T01:45:00.000Z",
+      "state": "ran",
+      "delay_s": 1269,
+      "run": {
+        "id": 53073475959,
+        "created_at": "2027-01-01T02:06:09Z",
+        "run_started_at": "2027-01-01T02:06:09Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53073475959"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2027-01-01T01:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T02:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T02:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2027-01-01T02:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2027-01-01T02:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2027-01-01T02:30:00.000Z",
+      "state": "ran",
+      "delay_s": 1778,
+      "run": {
+        "id": 53079236495,
+        "created_at": "2027-01-01T02:59:38Z",
+        "run_started_at": "2027-01-01T02:59:38Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53079236495"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2027-01-01T02:37:00.000Z",
+      "state": "ran",
+      "delay_s": 1887,
+      "run": {
+        "id": 53080174413,
+        "created_at": "2027-01-01T03:08:27Z",
+        "run_started_at": "2027-01-01T03:08:27Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53080174413"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2027-01-01T02:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2027-01-01T02:53:00.000Z",
+      "state": "ran",
+      "delay_s": 1621,
+      "run": {
+        "id": 53081406499,
+        "created_at": "2027-01-01T03:20:01Z",
+        "run_started_at": "2027-01-01T03:20:01Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53081406499"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T03:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T03:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2027-01-01T03:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2027-01-01T03:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2027-01-01T03:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2027-01-01T03:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2027-01-01T03:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2027-01-01T03:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T04:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T04:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2027-01-01T04:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2027-01-01T04:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2027-01-01T04:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2027-01-01T04:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2027-01-01T04:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2027-01-01T04:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T05:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T05:05:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2027-01-01T05:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2027-01-01T05:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2027-01-01T05:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2027-01-01T05:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2027-01-01T05:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2027-01-01T05:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T06:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T06:05:00.000Z",
+      "state": "ran",
+      "delay_s": 1710,
+      "run": {
+        "id": 53101218855,
+        "created_at": "2027-01-01T06:33:30Z",
+        "run_started_at": "2027-01-01T06:33:30Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/barbarkaragul-oss/will-github-run-my-cron/actions/runs/53101218855"
+      },
+      "extra_runs": []
+    },
+    {
+      "canary": ":15",
+      "tick": "2027-01-01T06:15:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":17",
+      "tick": "2027-01-01T06:17:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":30",
+      "tick": "2027-01-01T06:30:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":37",
+      "tick": "2027-01-01T06:37:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":45",
+      "tick": "2027-01-01T06:45:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":53",
+      "tick": "2027-01-01T06:53:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":00",
+      "tick": "2027-01-01T07:00:00.000Z",
+      "state": "pending",
+      "delay_s": null,
+      "run": null,
+      "extra_runs": []
+    },
+    {
+      "canary": ":05",
+      "tick": "2027-01-01T07:05:00.000Z",
       "state": "pending",
       "delay_s": null,
       "run": null,
